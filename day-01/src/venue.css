@@ -1,0 +1,50 @@
+:root {
+    --night: #141a2e;
+    --night-card: #1d2542;
+    --night-edge: #2f3a63;
+    --frost: #dbe7f3;
+    --frost-dim: #93a4bd;
+    --ember: #e3a857;
+    --crimson: #b3342f;
+
+    --font-title: 'Cormorant Garamond', Georgia, serif;
+    --font-body: 'Source Sans 3', system-ui, sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--night-edge)
+}
+.grid {
+    display: flex;
+    justify-content: center;
+   gap: 5rem;
+}
+article {
+    color: var(--frost);
+    padding: 1em;
+    border: 2px solid var(--night-card);
+    border-radius: 15px;
+    background-color: var(--night);
+    transition: transform 0.2s ease, border-color 0.2s ease;
+
+}
+article:hover {
+    transform: translateY(-4px);
+    border-color: var(--ember);
+}
+.time {
+    color: var(--ember);
+}
+.title {
+    margin: 1em 0;
+}
+.footer {
+    border-top: 2px solid var(--night-edge);
+    padding-top: 0.5em;
+    margin-top: auto;
+}
