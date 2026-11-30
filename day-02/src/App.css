@@ -1,0 +1,11 @@
+@import "tailwindcss";
+.card {
+  padding: 1em;
+}
+
+.btn {
+  padding: 8px;
+  margin-right: 8px;
+  border-radius: 10px;
+  border: 2px solid rgb(109, 107, 107);
+}
