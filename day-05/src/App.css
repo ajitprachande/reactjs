@@ -1,0 +1,59 @@
+.shell {
+  background: palegoldenrod;
+}
+
+.btn {
+  background-color: rgb(79, 79, 247);
+  border: 1px solid blue;
+  padding: 5px;
+  font-size: 17px;
+  border-radius: 10px;
+  color: white;
+  font-weight: bold;
+  margin: 10px;
+  cursor: pointer;
+
+}
+
+.btn:hover {
+  background-color: blue;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  margin: 40px auto;
+  padding: 25px;
+  gap: 30px;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  max-width: 420px;
+  background: #fff;
+}
+
+.form label {
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  font-size: 20px;
+  color: #374151;
+  font-weight: 600;
+}
+
+.form input, .form select {
+  padding: 5px;
+  font-size: 18px;
+  color: #000000;
+}
+
+
+button {
+  font-size: 25px;
+  padding: 10px 5px;
+  background-color: blue;
+  margin: 15px;
+  border-radius: 5px;
+  color: white;
+  border: none;
+}
