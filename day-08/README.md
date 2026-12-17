@@ -1,6 +1,4 @@
-# React.js Learning – Day 2
-
-## Topics Covered
+## Today Topics Covered
 
 ### 1. React Data Binding
 - Learned how React uses one-way data binding to pass and display data in components.
