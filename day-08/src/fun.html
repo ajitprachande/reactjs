@@ -1,0 +1,47 @@
+<script>
+
+    // const userName = prompt("ENter Name")
+    // const designation = prompt("ENter designation")
+    // const productName = prompt("ENter ProductName")
+
+    // class Product {
+    //     _productName;
+    //     get ProductName() {
+    //         return this._productName;
+    //     }
+
+    //     set ProductName(newName) {
+    //         if (designation === "admin") {
+    //             this._productName = newName;
+    //         }
+    //         else {
+    //             document.write(`Hello ${userName} You are not authorized to give product name.`)
+    //         }
+    //     }
+    // }
+
+    // const obj = new Product;
+    // obj.ProductName = productName;
+
+    // if (obj.ProductName) {
+    //     document.write("Product name: " + obj.ProductName)
+    // }
+
+    class Base {
+        constructor(name) {
+            document.write("base class:" + name+ "<br >")
+        }
+    }
+
+    class derived extends Base {
+        constructor() {
+            super("AJIT");
+            document.write("derived class:")
+        }
+    }
+    const obj = new derived();
+    const obj2 = new derived();
+
+
+
+</script>
